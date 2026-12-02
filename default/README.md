@@ -1,4 +1,4 @@
-Custom Colors
+#Custom Colors
 
 Import custom colors with optional custom achievements into the Geometry Dash color selector.
 
