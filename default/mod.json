@@ -1,17 +1,19 @@
 {
-	"geode": "6.1.0",
-	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
-	},
-	"id": "haneeeees.custom-colors",
-	"name": "Custom Colors",
-	"version": "v1.0.0",
-	"developer": "HANEEEEES",
-	"description": "Import custom colors with optional custom achievements into the GD color selector.",
-	"dependencies": {
-		"geode.node-ids": ">=v1.24.0"
-	}
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "haneeeees.custom-colors",
+  "name": "Custom Colors",
+  "version": "v1.0.0",
+  "developer": "HANEEEEES",
+  "description": "Add custom colors to the garage color page, save player color selections, and track custom achievements.",
+  "tags": [
+    "customization",
+    "interface",
+    "offline"
+  ]
 }
